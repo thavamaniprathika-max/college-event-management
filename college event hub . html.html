@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Event Hub</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#0c1220;color:#eef2ff;line-height:1.6}
+header{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:20px 7%;background:#121d30;flex-wrap:wrap;position:sticky;top:0;z-index:10}
+.brand{font-weight:800;color:white;text-decoration:none;letter-spacing:1px;font-size:18px}
+.brand span,small,.event-date{color:#35d0ba}
+nav{display:flex;gap:16px;flex-wrap:wrap}
+nav a{color:#cbd5e1;text-decoration:none;font-size:14px}
+nav a:hover{color:#35d0ba}
+.hero{padding:85px 8%;background:linear-gradient(120deg,#132b3a,#17213c)}
+.hero h1{font-size:clamp(38px,7vw,68px);line-height:1.1;margin:15px 0}
+.hero em{color:#35d0ba;font-style:normal}
+.hero p{max-width:560px;color:#cbd5e1;margin:15px 0 22px}
+.btn{display:inline-block;background:#35d0ba;color:#07151a;padding:12px 22px;border:0;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:12px;cursor:pointer}
+.section{padding:55px 7%;text-align:center}
+.section h1,.section h2{margin:10px 0 25px}
+.page{min-height:65vh}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin-top:25px;text-align:left}
+.card{background:#17243a;border:1px solid #263a52;border-radius:13px;padding:23px}
+.card h3{margin:10px 0;color:white}
+.card p{color:#b8c5d6;margin:5px 0}
+.event-date{font-size:13px;font-weight:bold}
+.timeline{max-width:650px;margin:25px auto;text-align:left;display:grid;gap:12px}
+.form,.about{max-width:600px;margin:20px auto;text-align:left}
+form{display:grid;gap:9px;margin-top:18px}
+label{font-size:14px;color:#cbd5e1}
+input,select{width:100%;padding:12px;border-radius:6px;border:1px solid #40516a;background:#0c1220;color:white;margin-bottom:8px}
+.about h3{color:#35d0ba;margin:20px 0 8px}
+.about ul{padding-left:22px;color:#cbd5e1}
+.note{font-size:13px;color:#9fb0c5;margin-top:18px}
+footer{text-align:center;padding:22px;background:#121d30;color:#9fb0c5;font-size:13px}
+.thankyou{min-height:65vh;display:flex;justify-content:center;align-items:center}
+.thankyou h1{color:#35d0ba;font-size:45px}
+@media(max-width:600px){header{flex-direction:column;text-align:center}nav{justify-content:center;gap:11px}.hero{padding:60px 7%}.section{padding:40px 6%}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#home">COLLEGE <span>EVENT HUB</span></a>
+<nav>
+<a href="#home">Home</a><a href="#events">Events</a><a href="#schedule">Schedule</a><a href="#register">Register</a><a href="#about">About</a>
+</nav>
+</header>
+<section class="hero" id="home">
+<small>YOUR CAMPUS. YOUR STAGE.</small>
+<h1>Every Event.<br><em>One Destination.</em></h1>
+<p>Discover campus activities, explore exciting events and make every college moment memorable.</p>
+<a class="btn" href="#events">Explore Events</a>
+</section>
+<section class="section">
+<small>WHAT'S HAPPENING?</small><h2>Find Your Next Experience</h2>
+<div class="grid">
+<article class="card"><h3>Cultural Fest</h3><p>Music, dance and creative performances.</p></article>
+<article class="card"><h3>Tech Fest</h3><p>Ideas, coding and exciting challenges.</p></article>
+<article class="card"><h3>Sports Meet</h3><p>Team spirit, energy and competition.</p></article>
+</div>
+</section>
+<section class="section page" id="events">
+<small>EXPLORE</small><h1>Upcoming Events</h1>
+<div class="grid">
+<article class="card"><span class="event-date">JAN 12 · 10:00 AM</span><h3>Rhythm – Cultural Day</h3><p>Music, dance and talent showcase.</p><p>Venue: Main Auditorium</p></article>
+<article class="card"><span class="event-date">JAN 18 · 9:30 AM</span><h3>TechNova – Tech Fest</h3><p>Innovation and technical challenges.</p><p>Venue: Computer Science Block</p></article>
+<article class="card"><span class="event-date">JAN 25 · 8:00 AM</span><h3>PlayOn – Sports Meet</h3><p>Games and team competitions.</p><p>Venue: Sports Ground</p></article>
+<article class="card"><span class="event-date">FEB 02 · 11:00 AM</span><h3>IdeaSphere – Workshop</h3><p>Learn, share and build new skills.</p><p>Venue: Seminar Hall</p></article>
+</div>
+</section>
+<section class="section page" id="schedule">
+<small>SAVE THE DATES</small><h1>Event Schedule</h1>
+<div class="timeline">
+<article class="card"><span class="event-date">12 JAN</span><h3>Rhythm – Cultural Day</h3><p>10:00 AM · Main Auditorium</p></article>
+<article class="card"><span class="event-date">18 JAN</span><h3>TechNova – Tech Fest</h3><p>9:30 AM · Computer Science Block</p></article>
+<article class="card"><span class="event-date">25 JAN</span><h3>PlayOn – Sports Meet</h3><p>8:00 AM · Sports Ground</p></article>
+<article class="card"><span class="event-date">02 FEB</span><h3>IdeaSphere – Workshop</h3><p>11:00 AM · Seminar Hall</p></article>
+</div>
+<p class="note">Sample dates and venues. Replace them with your college's actual event details.</p>
+</section>
+<section class="section page" id="register">
+<small>BE PART OF IT</small><h1>Event Registration</h1>
+<div class="card form"><p>Fill in the details to register for an event.</p>
+<form onsubmit="event.preventDefault(); alert('Demo only: your registration has not been saved or sent.');">
+<label for="studentName">Student Name</label><input id="studentName" type="text" placeholder="Enter your name" required>
+<label for="email">Email Address</label><input id="email" type="email" placeholder="Enter your email" required>
+<label for="event">Choose Event</label>
+<select id="event" required><option value="">Select an event</option><option>Rhythm – Cultural Day</option><option>TechNova – Tech Fest</option><option>PlayOn – Sports Meet</option><option>IdeaSphere – Workshop</option></select>
+<label for="department">Department</label><input id="department" type="text" placeholder="e.g. CSE" required>
+<button type="submit" class="btn">Submit Registration</button>
+</form>
+<p class="note">Demo only: registrations are not saved or sent. A backend or form service is needed for real registration.</p>
+</div>
+</section>
+<section class="section page" id="about">
+<small>ABOUT THE PROJECT</small><h1>Bringing Campus Together</h1>
+<div class="card about">
+<p>Campus Event Hub is a college event management website concept that brings event information together in one place.</p>
+<h3>Project Objectives</h3>
+<ul><li>Display upcoming college events.</li><li>Share event dates, times and venues.</li><li>Help students discover activities.</li><li>Provide a sample registration interface.</li></ul>
+<h3>Project Details</h3><p>Technology: HTML and CSS</p><p>Department: CSE</p><p>Project: College Mini Project</p>
+</div>
+</section>
+<section class="section thankyou" id="thankyou">
+<div class="card">
+<h1>THANK YOU!</h1>
+<h2>Thank You for Visiting Campus Event Hub</h2>
+<p>We hope you enjoyed exploring our college events. Stay connected and participate in exciting events!</p>
+<a href="#home" class="btn">Back to Home</a>
+</div>
+</section>
+<footer>© 2026 Campus Event Hub · College Mini Project</footer>
+</body>
+</html>
+
+
